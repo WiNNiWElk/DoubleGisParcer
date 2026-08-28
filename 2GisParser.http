@@ -1,0 +1,6 @@
+@_2GisParser_HostAddress = http://localhost:5136
+
+GET {{_2GisParser_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
